@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 💗</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #ffd6e7, #ffeef5);
+  text-align: center;
+  color: #d63384;
+}
+
+/* floating hearts */
+.heart {
+  position: absolute;
+  color: #ff69b4;
+  animation: float 6s infinite;
+  font-size: 20px;
+}
+
+@keyframes float {
+  0% {transform: translateY(100vh);}
+  100% {transform: translateY(-10vh);}
+}
+
+.container {
+  padding: 50px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+
+button {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #ff3d9a;
+}
+</style>
+</head>
+
+<body>
+
+<!-- floating hearts -->
+<div class="heart" style="left:10%;">💗</div>
+<div class="heart" style="left:30%;">💖</div>
+<div class="heart" style="left:50%;">💗</div>
+<div class="heart" style="left:70%;">💖</div>
+<div class="heart" style="left:90%;">💗</div>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday My Love 💗</h1>
+
+<p>
+Even if we’re far apart, my heart is always with you.<br><br>
+Today is your special day, and I just want you to know how much I appreciate you.<br><br>
+I may not be there beside you, but I’m always yours — no matter the distance.
+</p>
+
+<br>
+
+<h3>💌 Open when you need me:</h3>
+
+<button onclick="alert('I love you always 💗 Even when I’m not there, I’m cheering for you every day.')">
+When you miss me
+</button>
+
+<button onclick="alert('Smile baby 💗 You deserve all the happiness today and always.')">
+When you’re sad
+</button>
+
+<button onclick="alert('Happy Birthday again!! 🎉 I wish I could hug you right now 💗')">
+Birthday message
+</button>
+
+</div>
+
+</body>
+</html>
